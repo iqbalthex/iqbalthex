@@ -16,8 +16,6 @@
 
 ## Stats
 
-### Github
 [![GitHub Streak](https://streak-stats.demolab.com?user=iqbalthex&theme=python-dark&date_format=j%20M%5B%20Y%5D&fire=00EB90&border_radius=20&ring=63A8EB)](https://git.io/streak-stats)
 
-### Wakatime
-[![Harlok's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=iqbal_8rgz&theme=outrun)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=iqbalthex&langs_count=5&hide_values=true&theme=dark_github)](https://github-stats-extended.vercel.app)
